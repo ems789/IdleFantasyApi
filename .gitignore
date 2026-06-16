@@ -1,0 +1,34 @@
+# Build output
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+.vs/
+
+# ASP.NET Core
+appsettings.*.local.json
+
+# Secrets
+secrets.json
+*.pfx
+*.p12
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Rider / JetBrains
+.idea/
+
+# VSCode
+.vscode/
+
+# NuGet
+*.nupkg
+.nuget/
